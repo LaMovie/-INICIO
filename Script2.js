@@ -22,7 +22,7 @@ function construirLista() {
             tipo = 'Serie';
         } else if (nombreMin.includes('🌐')) {
             tipo = 'Copy';
-        } else if (url.includes('pelisflix') || url.includes('lamovie.la')) {
+        } else if (url.includes('lamovie.la')) {
             tipo = 'Aux';
         }
 
